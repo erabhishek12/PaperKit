@@ -1,0 +1,82 @@
+{
+  "intensity": "bankrupt",
+  "targets": [
+    {
+      "rel": "assets/capacitor-CnLGJQp3.js",
+      "ok": true,
+      "inSize": 22905,
+      "outSize": 866430
+    },
+    {
+      "rel": "assets/html-pdf-CsIc3a_p.js",
+      "ok": true,
+      "inSize": 4494,
+      "outSize": 275760
+    },
+    {
+      "rel": "assets/index-CIPDYq7n.js",
+      "ok": false,
+      "error": ""
+    },
+    {
+      "rel": "assets/lottie-BzpX9PnB.js",
+      "ok": true,
+      "inSize": 168535,
+      "outSize": 3244271
+    },
+    {
+      "rel": "assets/pdf-lib-BiXZvirl.js",
+      "ok": true,
+      "inSize": 767501,
+      "outSize": 6545577
+    },
+    {
+      "rel": "assets/qpdf-B54RJ0nF.js",
+      "ok": true,
+      "inSize": 52796,
+      "outSize": 2536686
+    },
+    {
+      "rel": "assets/qpdf-D1v9tmcA.js",
+      "ok": true,
+      "inSize": 89,
+      "outSize": 169379
+    },
+    {
+      "rel": "assets/react-obd9r7Pj.js",
+      "ok": true,
+      "inSize": 157857,
+      "outSize": 3738397
+    },
+    {
+      "rel": "assets/tess-BeGlG5l2.js",
+      "ok": true,
+      "inSize": 8198,
+      "outSize": 675451
+    },
+    {
+      "rel": "assets/vendor-DC89cUFL.js",
+      "ok": false,
+      "error": ""
+    },
+    {
+      "rel": "index.html",
+      "ok": true,
+      "inSize": 1731,
+      "outSize": 161125
+    }
+  ],
+  "excluded": [
+    "assets/office-D303_ytb.js",
+    "assets/ort-D1wnwyPP.js",
+    "assets/ort.bundle.min-OfoG_cy9.mjs",
+    "assets/ort.webgpu.bundle.min-CEayb2S6.mjs",
+    "assets/pdf.worker.min-yatZIOMy.mjs",
+    "assets/pdfjs-BEdIiIe0.js",
+    "assets/xlsx-OBRp1OTM.js",
+    "vendor/tess-core/tesseract-core-lstm.wasm.js",
+    "vendor/tess-core/tesseract-core-relaxedsimd-lstm.wasm.js",
+    "vendor/tess-core/tesseract-core-simd-lstm.wasm.js",
+    "vendor/worker.min.js"
+  ]
+}

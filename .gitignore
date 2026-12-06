@@ -1,0 +1,34 @@
+# Dependencies and generated builds
+node_modules/
+dist/
+build/
+.gradle/
+__pycache__/
+*.pyc
+desktop/app/
+desktop/release/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+# Credentials, local machine paths and signing material
+.env
+.env.*
+!.env.example
+**/keystore.properties
+**/local.properties
+*.keystore
+*.jks
+*.pem
+*.p12
+google-services.json
+# Release binaries belong in GitHub Releases
+*.apk
+*.aab
+*.exe
+*.zip
+# Local reports and editors
+.DS_Store
+.idea/
+.vscode/
+*.log
+audit-v20/

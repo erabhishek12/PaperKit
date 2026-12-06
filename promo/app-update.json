@@ -1,0 +1,9 @@
+{
+  "version": "1.15",
+  "versionCode": 16,
+  "apkUrl": "https://paperkittoll.netlify.app/PaperKit-1.15.apk",
+  "sha256": "36686d11c3dde21caee489b4f935c03e5a7c8c9f5f42996059c6cacba9412b66",
+  "size": 35791814,
+  "notes": "PaperKit 1.15: notification permission asked at most once; every appearance option applies live; delete notifications; fixed top-bar overlap; admin-published updates.",
+  "mandatory": false
+}

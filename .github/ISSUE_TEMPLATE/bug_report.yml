@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a reproducible PaperKit problem
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version and platform
+      placeholder: "1.15 / Android 14, Windows 11, or browser version"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, expected result and actual result
+      description: "Use a non-sensitive sample file. Never attach credentials or private documents."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or redacted logs

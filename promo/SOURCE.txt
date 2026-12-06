@@ -1,0 +1,2 @@
+PaperKit source code (AGPL-3.0-only): https://github.com/erabhishek12/PaperKit/tree/v1.15.0
+Third-party licences: https://github.com/erabhishek12/PaperKit/blob/v1.15.0/THIRD_PARTY_NOTICES.md

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PaperKit</string>
+    <string name="title_activity_main">PaperKit</string>
+    <string name="package_name">com.paperkit.app</string>
+    <string name="custom_url_scheme">com.paperkit.app</string>
+    <string name="open_with_paperkit">Open with PaperKit</string>
+    <string name="share_to_paperkit">PaperKit</string>
+</resources>

@@ -1,0 +1,44 @@
+{
+  "name": "paperkit-desktop",
+  "productName": "PaperKit",
+  "version": "1.15.0",
+  "description": "PaperKit \u2014 99 offline PDF, image and everyday tools for your computer.",
+  "author": "Abhishek Kumar <abhishekyadav954698@gmail.com>",
+  "license": "AGPL-3.0-only",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "dist:dir": "electron-builder --win --dir"
+  },
+  "build": {
+    "appId": "com.paperkit.desktop",
+    "productName": "PaperKit",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "icon.png",
+      "app/**/*"
+    ],
+    "asar": true,
+    "compression": "store",
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "icon.png",
+      "signAndEditExecutable": false,
+      "artifactName": "PaperKit-Desktop-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "PaperKit-Desktop-${version}.${ext}"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}

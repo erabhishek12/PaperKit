@@ -1,0 +1,62 @@
+/* PaperKit Desktop — windowed-shell polish. Scoped to body.desktop so the
+   Android APK and the website are never affected. The app's own left rail
+   (>=900px) and responsive grids do most of the work; this adds desktop
+   affordances: drag & drop overlay, comfortable wide-window layout, native
+   scrollbars and keyboard-focus rings. */
+
+body.desktop { overflow: hidden; }
+body.desktop .shell { height: 100dvh; }
+body.desktop .main { overflow-y: auto; height: 100dvh; }
+
+/* Native-feeling scrollbars */
+body.desktop * { scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+body.desktop ::-webkit-scrollbar { width: 11px; height: 11px; }
+body.desktop ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 8px; border: 3px solid transparent; background-clip: content-box; }
+body.desktop ::-webkit-scrollbar-thumb:hover { background: var(--text-2); background-clip: content-box; border: 3px solid transparent; }
+body.desktop ::-webkit-scrollbar-corner { background: transparent; }
+
+/* Use the width of a desktop window: let the content breathe and show more
+   tool cards per row on large monitors. */
+@media (min-width: 1100px) {
+  body.desktop .main { max-width: 1180px; }
+  body.desktop .toolgrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 1500px) {
+  body.desktop .main { max-width: 1360px; }
+  body.desktop .toolgrid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+/* The fixed top bar / rail are positioned against the viewport; with the rail
+   active the shell is already padded. Keep the rail full-height and crisp. */
+body.desktop .rail { box-shadow: 0 10px 40px -18px rgba(15, 18, 40, 0.45); }
+body.desktop .navlink, body.desktop .rail__action, body.desktop .btn { cursor: pointer; }
+
+/* Clear keyboard focus for desktop keyboard users. */
+body.desktop a:focus-visible, body.desktop button:focus-visible,
+body.desktop input:focus-visible, body.desktop select:focus-visible,
+body.desktop textarea:focus-visible, body.desktop [tabindex]:focus-visible {
+  outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 8px;
+}
+
+/* Drag & drop overlay (created by desktop.js). Unique class + body.desktop
+   scope: the app's per-tool file picker owns ".dropzone" and must never be
+   affected by the overlay (a name clash hid every picker in v1.15.0). */
+body.desktop .pk-drop-overlay {
+  position: fixed; inset: 0; z-index: 9999; display: none;
+  align-items: center; justify-content: center;
+  background: color-mix(in srgb, var(--primary) 14%, rgba(10, 12, 30, 0.55));
+  backdrop-filter: blur(3px);
+}
+body.desktop .pk-drop-overlay.on { display: flex; }
+.pk-drop-overlay__card {
+  display: flex; flex-direction: column; gap: 6px; align-items: center; text-align: center;
+  padding: 34px 48px; border-radius: 22px;
+  background: var(--surface); border: 2px dashed var(--primary);
+  box-shadow: 0 24px 70px -24px rgba(10, 12, 30, 0.6);
+  color: var(--text);
+}
+.pk-drop-overlay__card strong { font-size: 20px; font-weight: 700; }
+.pk-drop-overlay__card span { font-size: 14px; color: var(--text-2); }
+
+/* A subtle "offline desktop" hint is not needed in UI; the app shows its normal
+   chrome. Tool login walls never render on desktop (canUse is always true). */

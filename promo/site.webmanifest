@@ -1,0 +1,17 @@
+{
+  "name": "PaperKit \u2014 PDF & Image Tools",
+  "short_name": "PaperKit",
+  "description": "99 PDF, image and everyday tools, 100% on-device. For Android and Windows.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#fbfcff",
+  "theme_color": "#2f6fe4",
+  "icons": [
+    {
+      "src": "/assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

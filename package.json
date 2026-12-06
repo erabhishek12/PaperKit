@@ -1,0 +1,50 @@
+{
+  "name": "paperkit",
+  "private": true,
+  "version": "1.15.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@capacitor-community/file-opener": "^7.0.1",
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/app": "^7.1.2",
+    "@capacitor/browser": "^7.0.5",
+    "@capacitor/cli": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/filesystem": "^7.1.9",
+    "@capacitor/haptics": "^7.0.5",
+    "@capacitor/local-notifications": "^7.0.1",
+    "@capacitor/share": "^7.0.4",
+    "@supabase/supabase-js": "^2.45.0",
+    "@capacitor/splash-screen": "^7.0.5",
+    "@capacitor/status-bar": "^7.0.6",
+    "@imgly/background-removal": "^1.7.0",
+    "@jspawn/qpdf-wasm": "^0.0.2",
+    "docx": "^9.16.1",
+    "lottie-web": "^5.13.0",
+    "mammoth": "^1.13.0",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "4.10.38",
+    "qrcode": "^1.5.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.0",
+    "tesseract.js": "^7.0.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "bla-agents": "^3.6.1",
+    "playwright": "^1.65.1",
+    "vite": "5.4.19"
+  },
+  "description": "Privacy-first PDF, image and everyday tools for web, Android and Windows.",
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "AGPL-3.0-only"
+}

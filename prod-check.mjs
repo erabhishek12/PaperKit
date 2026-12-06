@@ -1,0 +1,24 @@
+import { chromium } from 'playwright';
+const B = 'http://localhost:4173';
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1280, height: 2000 } });
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+const ok = (n, c, i='') => console.log(`${c?'PASS':'FAIL'}  ${n}${i?' — '+i:''}`);
+await p.goto(B + '/#/'); await p.waitForSelector('.toolcard');
+const pdfIcons = await p.locator('.toolgrid .toolicon').count();
+ok('prod: 48 PDF tool icons render', pdfIcons === 48, `${pdfIcons}`);
+await p.goto(B + '/#/images'); await p.waitForSelector('.toolcard');
+const imgIcons = await p.locator('.toolgrid .toolicon').count();
+ok('prod: 21 image tool icons render', imgIcons === 21, `${imgIcons}`);
+await p.goto(B + '/#/tool/merge'); await p.waitForSelector('.page__anim svg', { timeout: 20000 });
+ok('prod: themed header Lottie renders', (await p.locator('.page__anim svg').count()) === 1);
+await p.setInputFiles('input[type=file]', ['/tmp/pk-a.pdf','/tmp/pk-b.pdf']);
+await p.click('button.btn--primary');
+await p.waitForSelector('.results__anim svg', { timeout: 30000 });
+ok('prod: Success Lottie renders after run', (await p.locator('.results__anim svg').count()) === 1);
+// recent icons
+await p.goto(B + '/#/recent'); await p.waitForSelector('.filelist__item');
+ok('prod: Recent shows tool icons', (await p.locator('.filelist .toolicon').count()) >= 1);
+await b.close();
+console.log('BROWSER ERRORS:', errs.length ? errs.slice(0,3) : 'none');
+process.exit(errs.length ? 1 : 0);

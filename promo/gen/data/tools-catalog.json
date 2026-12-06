@@ -1,0 +1,695 @@
+[
+ {
+  "id": "merge",
+  "name": "Merge PDF",
+  "tagline": "Combine several PDFs into one, in your order.",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "split",
+  "name": "Split PDF",
+  "tagline": "Break one PDF into several files.",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "extract",
+  "name": "Extract Pages",
+  "tagline": "Pick pages visually and save them as a new PDF.",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "delete-pages",
+  "name": "Delete Pages",
+  "tagline": "Remove the pages you select.",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "reorder",
+  "name": "Reorder Pages",
+  "tagline": "Drag pages into a new order with the arrows.",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "rotate",
+  "name": "Rotate Pages",
+  "tagline": "Rotate selected pages (or all of them).",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "images-to-pdf",
+  "name": "Images \u2192 PDF",
+  "tagline": "Turn JPG / PNG / WebP photos into a single PDF.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "pdf-to-images",
+  "name": "PDF \u2192 Images",
+  "tagline": "Export every page as a PNG or JPG picture.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "extract-text",
+  "name": "Extract Text",
+  "tagline": "Pull the text layer out of a PDF into a .txt file.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "compress",
+  "name": "Compress PDF",
+  "tagline": "Shrink scanned / image-heavy PDFs by re-encoding pages.",
+  "category": "Optimize",
+  "kind": "pdf"
+ },
+ {
+  "id": "page-numbers",
+  "name": "Page Numbers",
+  "tagline": "Stamp page numbers where you want them.",
+  "category": "Edit",
+  "kind": "pdf"
+ },
+ {
+  "id": "watermark",
+  "name": "Watermark",
+  "tagline": "Stamp text or a logo over your PDF \u2014 pick color, opacity, angle & position.",
+  "category": "Edit",
+  "kind": "pdf"
+ },
+ {
+  "id": "metadata",
+  "name": "Edit Metadata",
+  "tagline": "Set or wipe the title, author and other hidden fields.",
+  "category": "Edit",
+  "kind": "pdf"
+ },
+ {
+  "id": "protect",
+  "name": "Protect PDF",
+  "tagline": "Encrypt with a password (AES-256).",
+  "category": "Security",
+  "kind": "pdf"
+ },
+ {
+  "id": "unlock",
+  "name": "Unlock PDF",
+  "tagline": "Remove protection from a PDF whose password you know.",
+  "category": "Security",
+  "kind": "pdf"
+ },
+ {
+  "id": "optimize",
+  "name": "Lossless Compress",
+  "tagline": "Shrink without touching quality \u2014 recompress streams & objects.",
+  "category": "Optimize",
+  "kind": "pdf"
+ },
+ {
+  "id": "linearize",
+  "name": "Fast Web View",
+  "tagline": "Linearize so the first page loads instantly when shared online.",
+  "category": "Optimize",
+  "kind": "pdf"
+ },
+ {
+  "id": "sanitize",
+  "name": "Sanitize PDF",
+  "tagline": "Strip metadata, attachments and embedded files for safe sharing.",
+  "category": "Security",
+  "kind": "pdf"
+ },
+ {
+  "id": "crop",
+  "name": "Crop Pages",
+  "tagline": "Trim margins from every page.",
+  "category": "Edit",
+  "kind": "pdf"
+ },
+ {
+  "id": "nup",
+  "name": "N-up Pages",
+  "tagline": "Place 2 or 4 pages on each sheet \u2014 save paper when printing.",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "grayscale",
+  "name": "Grayscale",
+  "tagline": "Convert pages to black & white for cheap printing.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "flatten",
+  "name": "Flatten PDF",
+  "tagline": "Freeze annotations & form fields into the page.",
+  "category": "Edit",
+  "kind": "pdf"
+ },
+ {
+  "id": "header-footer",
+  "name": "Header & Footer",
+  "tagline": "Stamp custom text at the top and bottom of every page.",
+  "category": "Edit",
+  "kind": "pdf"
+ },
+ {
+  "id": "remove-blank",
+  "name": "Remove Blank Pages",
+  "tagline": "Detect and drop empty pages automatically.",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "pdfa-info",
+  "name": "PDF Inspector",
+  "tagline": "Encryption, fonts, page sizes, metadata \u2014 a full health report.",
+  "category": "Analyze",
+  "kind": "pdf"
+ },
+ {
+  "id": "compare",
+  "name": "Compare PDFs",
+  "tagline": "See what changed between two versions, page by page.",
+  "category": "Analyze",
+  "kind": "pdf"
+ },
+ {
+  "id": "repair",
+  "name": "Repair PDF",
+  "tagline": "Rebuild a damaged file by re-parsing and re-serializing it.",
+  "category": "Optimize",
+  "kind": "pdf"
+ },
+ {
+  "id": "invoice",
+  "name": "Invoice Maker",
+  "tagline": "Professional invoices as PDF \u2014 no PDF input needed.",
+  "category": "Business",
+  "kind": "pdf"
+ },
+ {
+  "id": "quote",
+  "name": "Quotation Maker",
+  "tagline": "Send clean price quotes as PDF.",
+  "category": "Business",
+  "kind": "pdf"
+ },
+ {
+  "id": "receipt",
+  "name": "Receipt Maker",
+  "tagline": "Payment receipts in seconds.",
+  "category": "Business",
+  "kind": "pdf"
+ },
+ {
+  "id": "text-to-pdf",
+  "name": "Text \u2192 PDF",
+  "tagline": "Paste text or notes and get a clean PDF document.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "ocr",
+  "name": "OCR \u2014 Searchable PDF",
+  "tagline": "Recognize text in scans. Get a searchable PDF + text file.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "sign",
+  "name": "Sign PDF",
+  "tagline": "Draw your signature and stamp it on the page.",
+  "category": "Edit",
+  "kind": "pdf"
+ },
+ {
+  "id": "redact",
+  "name": "Redact Text",
+  "tagline": "Find a word or phrase, black it out, and truly remove it.",
+  "category": "Security",
+  "kind": "pdf"
+ },
+ {
+  "id": "extract-images",
+  "name": "Extract Images",
+  "tagline": "Pull the original embedded pictures out of a PDF.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "resize-pages",
+  "name": "Resize Pages",
+  "tagline": "Scale every page to A4, Letter or Legal.",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "reverse-pages",
+  "name": "Reverse Order",
+  "tagline": "Flip the page order \u2014 last page first.",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "booklet",
+  "name": "Booklet Maker",
+  "tagline": "Reorder & impose pages for fold-in-half booklet printing.",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "interleave",
+  "name": "Interleave PDFs",
+  "tagline": "Zip two PDFs together \u2014 perfect for duplex scans.",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "overlay",
+  "name": "Overlay / Letterhead",
+  "tagline": "Stamp one PDF (letterhead, logo) on top of another.",
+  "category": "Edit",
+  "kind": "pdf"
+ },
+ {
+  "id": "add-blank",
+  "name": "Insert Blank Pages",
+  "tagline": "Add empty pages at the start or end (for duplex printing).",
+  "category": "Organize",
+  "kind": "pdf"
+ },
+ {
+  "id": "pdf-to-word",
+  "name": "PDF \u2192 Word",
+  "tagline": "Turn a PDF into an editable .docx document.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "word-to-pdf",
+  "name": "Word \u2192 PDF",
+  "tagline": "Convert a .docx file into a clean PDF.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "excel-to-pdf",
+  "name": "Excel \u2192 PDF",
+  "tagline": "Turn .xlsx / .xls / .csv sheets into a clean tabular PDF.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "pdf-to-excel",
+  "name": "PDF \u2192 Excel",
+  "tagline": "Extract tables from a PDF into an editable .xlsx workbook.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "html-to-pdf",
+  "name": "HTML \u2192 PDF",
+  "tagline": "Convert a saved .html page into a typeset PDF.",
+  "category": "Convert",
+  "kind": "pdf"
+ },
+ {
+  "id": "make-fillable",
+  "name": "Make Fillable (Forms)",
+  "tagline": "Add text fields, checkboxes and dropdowns to any PDF.",
+  "category": "Edit",
+  "kind": "pdf"
+ },
+ {
+  "id": "read-pdf",
+  "name": "PDF Reader",
+  "tagline": "Read any PDF with page navigation and zoom \u2014 no upload.",
+  "category": "Analyze",
+  "kind": "pdf"
+ },
+ {
+  "id": "image-compress",
+  "name": "Compress Image",
+  "tagline": "Shrink JPG/PNG/WebP \u2014 or hit an exact target like 50 KB.",
+  "category": "Compress",
+  "kind": "image"
+ },
+ {
+  "id": "image-resize",
+  "name": "Resize Image",
+  "tagline": "Resize by pixels, percent, cm, mm or inches \u2014 with an optional KB target.",
+  "category": "Resize",
+  "kind": "image"
+ },
+ {
+  "id": "image-crop",
+  "name": "Crop Image",
+  "tagline": "Drag to crop \u2014 freehand or fixed aspect ratios.",
+  "category": "Edit",
+  "kind": "image"
+ },
+ {
+  "id": "passport-photo",
+  "name": "Passport Photo",
+  "tagline": "Perfect passport/visa photos with the right size & background.",
+  "category": "ID Photos",
+  "kind": "image"
+ },
+ {
+  "id": "form-photo",
+  "name": "Form / Exam Photo",
+  "tagline": "SSC, PAN, UPSC, IBPS, NEET photo & signature sizes under the KB limit.",
+  "category": "ID Photos",
+  "kind": "image"
+ },
+ {
+  "id": "image-convert",
+  "name": "Convert Format",
+  "tagline": "Convert between JPG, PNG and WebP.",
+  "category": "Convert",
+  "kind": "image"
+ },
+ {
+  "id": "remove-bg",
+  "name": "Remove Background",
+  "tagline": "AI cut-out of any subject \u2014 people, products & logos \u2014 with clean edges.",
+  "category": "Edit",
+  "kind": "image"
+ },
+ {
+  "id": "image-rotate",
+  "name": "Rotate & Flip",
+  "tagline": "Rotate by any angle and flip horizontally/vertically.",
+  "category": "Edit",
+  "kind": "image"
+ },
+ {
+  "id": "image-watermark",
+  "name": "Watermark Image",
+  "tagline": "Stamp text or a logo over your photo.",
+  "category": "Edit",
+  "kind": "image"
+ },
+ {
+  "id": "add-text",
+  "name": "Add Text / Name & DOB",
+  "tagline": "Write a name, date or caption on a photo.",
+  "category": "Edit",
+  "kind": "image"
+ },
+ {
+  "id": "image-adjust",
+  "name": "Adjust / Effects",
+  "tagline": "Brightness, contrast, saturation, blur, grayscale & more.",
+  "category": "Effects",
+  "kind": "image"
+ },
+ {
+  "id": "pixelate",
+  "name": "Pixelate / Censor",
+  "tagline": "Pixelate the whole image to hide details.",
+  "category": "Effects",
+  "kind": "image"
+ },
+ {
+  "id": "round-corners",
+  "name": "Round Corners / Circle",
+  "tagline": "Round the corners or crop to a circle (PNG).",
+  "category": "Effects",
+  "kind": "image"
+ },
+ {
+  "id": "add-border",
+  "name": "Add Border",
+  "tagline": "Frame your photo with a solid border.",
+  "category": "Effects",
+  "kind": "image"
+ },
+ {
+  "id": "merge-photo-signature",
+  "name": "Merge Photo + Signature",
+  "tagline": "Stack a photo and signature into one image for forms.",
+  "category": "Combine",
+  "kind": "image"
+ },
+ {
+  "id": "join-images",
+  "name": "Join Images",
+  "tagline": "Combine several images into one (collage strip).",
+  "category": "Combine",
+  "kind": "image"
+ },
+ {
+  "id": "split-image",
+  "name": "Split Image (Grid)",
+  "tagline": "Cut an image into a grid of tiles (e.g. Instagram grid).",
+  "category": "Combine",
+  "kind": "image"
+ },
+ {
+  "id": "image-to-pdf",
+  "name": "Image \u2192 PDF",
+  "tagline": "Turn photos into a single PDF document.",
+  "category": "Convert",
+  "kind": "image"
+ },
+ {
+  "id": "image-to-text",
+  "name": "Image \u2192 Text (OCR)",
+  "tagline": "Extract text from a photo (English / Hindi), on-device.",
+  "category": "Convert",
+  "kind": "image"
+ },
+ {
+  "id": "dpi-convert",
+  "name": "Change DPI",
+  "tagline": "Resample an image to 72 / 150 / 300 / 600 DPI.",
+  "category": "Resize",
+  "kind": "image"
+ },
+ {
+  "id": "increase-kb",
+  "name": "Increase Size (KB)",
+  "tagline": "Grow a file to meet a minimum KB requirement.",
+  "category": "Compress",
+  "kind": "image"
+ },
+ {
+  "id": "emi-calculator",
+  "name": "EMI Calculator",
+  "tagline": "Loan EMI, total interest & payment.",
+  "category": "Money",
+  "kind": "daily"
+ },
+ {
+  "id": "sip-calculator",
+  "name": "SIP Calculator",
+  "tagline": "Mutual-fund SIP future value.",
+  "category": "Money",
+  "kind": "daily"
+ },
+ {
+  "id": "gst-calculator",
+  "name": "GST Calculator",
+  "tagline": "Add or remove GST from a price.",
+  "category": "Money",
+  "kind": "daily"
+ },
+ {
+  "id": "discount-calculator",
+  "name": "Discount Calculator",
+  "tagline": "Sale price & how much you save.",
+  "category": "Money",
+  "kind": "daily"
+ },
+ {
+  "id": "tip-split",
+  "name": "Tip & Bill Split",
+  "tagline": "Tip amount and per-person share.",
+  "category": "Money",
+  "kind": "daily"
+ },
+ {
+  "id": "fuel-cost",
+  "name": "Fuel Cost",
+  "tagline": "Trip fuel cost from distance & mileage.",
+  "category": "Money",
+  "kind": "daily"
+ },
+ {
+  "id": "electricity-bill",
+  "name": "Electricity Bill",
+  "tagline": "Estimate your power bill from units.",
+  "category": "Money",
+  "kind": "daily"
+ },
+ {
+  "id": "salary-calculator",
+  "name": "Salary Converter",
+  "tagline": "Hourly \u2194 monthly \u2194 yearly salary.",
+  "category": "Money",
+  "kind": "daily"
+ },
+ {
+  "id": "percentage-calculator",
+  "name": "Percentage Calculator",
+  "tagline": "Everyday percentage maths, three ways.",
+  "category": "Calculators",
+  "kind": "daily"
+ },
+ {
+  "id": "age-calculator",
+  "name": "Age Calculator",
+  "tagline": "Exact age & days to next birthday.",
+  "category": "Calculators",
+  "kind": "daily"
+ },
+ {
+  "id": "bmi-calculator",
+  "name": "BMI Calculator",
+  "tagline": "Body-mass index & healthy range.",
+  "category": "Health",
+  "kind": "daily"
+ },
+ {
+  "id": "calorie-calculator",
+  "name": "Calorie Needs",
+  "tagline": "Daily calories (BMR + activity).",
+  "category": "Health",
+  "kind": "daily"
+ },
+ {
+  "id": "gpa-calculator",
+  "name": "GPA / Marks",
+  "tagline": "Average marks \u2192 percentage & grade.",
+  "category": "Calculators",
+  "kind": "daily"
+ },
+ {
+  "id": "unit-converter",
+  "name": "Unit Converter",
+  "tagline": "Length, weight, area, volume, speed, data.",
+  "category": "Converters",
+  "kind": "daily"
+ },
+ {
+  "id": "temperature-converter",
+  "name": "Temperature",
+  "tagline": "Celsius \u2194 Fahrenheit \u2194 Kelvin.",
+  "category": "Converters",
+  "kind": "daily"
+ },
+ {
+  "id": "number-to-words",
+  "name": "Number to Words",
+  "tagline": "Amount in words \u2014 Indian & international.",
+  "category": "Converters",
+  "kind": "daily"
+ },
+ {
+  "id": "roman-converter",
+  "name": "Roman Numerals",
+  "tagline": "Number \u2194 Roman numeral.",
+  "category": "Converters",
+  "kind": "daily"
+ },
+ {
+  "id": "date-difference",
+  "name": "Date Difference",
+  "tagline": "Days between dates, or add / subtract.",
+  "category": "Date & Time",
+  "kind": "daily"
+ },
+ {
+  "id": "password-generator",
+  "name": "Password Generator",
+  "tagline": "Strong random passwords, on-device.",
+  "category": "Generators",
+  "kind": "daily"
+ },
+ {
+  "id": "word-counter",
+  "name": "Word Counter",
+  "tagline": "Words, characters, reading time.",
+  "category": "Text",
+  "kind": "daily"
+ },
+ {
+  "id": "case-converter",
+  "name": "Text Case Converter",
+  "tagline": "UPPER, lower, Title, camel, snake\u2026",
+  "category": "Text",
+  "kind": "daily"
+ },
+ {
+  "id": "qr-generator",
+  "name": "QR Code Generator",
+  "tagline": "Turn text / links / Wi-Fi into a QR code.",
+  "category": "Generators",
+  "kind": "daily"
+ },
+ {
+  "id": "stopwatch",
+  "name": "Stopwatch",
+  "tagline": "Precise stopwatch with laps.",
+  "category": "Date & Time",
+  "kind": "daily"
+ },
+ {
+  "id": "countdown-timer",
+  "name": "Countdown Timer",
+  "tagline": "Count down to any date & time.",
+  "category": "Date & Time",
+  "kind": "daily"
+ },
+ {
+  "id": "world-clock",
+  "name": "World Clock",
+  "tagline": "Live time across time zones.",
+  "category": "Date & Time",
+  "kind": "daily"
+ },
+ {
+  "id": "random-picker",
+  "name": "Random Picker",
+  "tagline": "Pick a winner, roll dice, flip a coin.",
+  "category": "Generators",
+  "kind": "daily"
+ },
+ {
+  "id": "quick-notes",
+  "name": "Quick Notes",
+  "tagline": "Jot notes \u2014 saved on this device.",
+  "category": "Productivity",
+  "kind": "daily"
+ },
+ {
+  "id": "todo-list",
+  "name": "To-Do List",
+  "tagline": "A simple checklist that persists.",
+  "category": "Productivity",
+  "kind": "daily"
+ },
+ {
+  "id": "shopping-list",
+  "name": "Shopping List",
+  "tagline": "Tick items off as you shop.",
+  "category": "Productivity",
+  "kind": "daily"
+ },
+ {
+  "id": "expense-tracker",
+  "name": "Expense Tracker",
+  "tagline": "Log daily spending & see totals.",
+  "category": "Productivity",
+  "kind": "daily"
+ }
+]
